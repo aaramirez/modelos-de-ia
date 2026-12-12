@@ -1,0 +1,36 @@
+# Modelos de IA
+
+> Cómo funciona por dentro un modelo de lenguaje: tokens, embeddings, atención y el Transformer, cómo se entrena y se alinea, cómo genera y razona, y cómo se evalúa y se elige.
+
+Curso visual e interactivo de Alexander A. Ramírez M., con licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Sitio: https://aaramirez.github.io/modelos-de-ia/
+
+Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso entero en un solo archivo: https://aaramirez.github.io/modelos-de-ia/curso-completo.md
+
+## Tabla de contenido
+
+- [Tabla de contenido](https://aaramirez.github.io/modelos-de-ia/temario.md)
+
+## Parte 1 · Del texto a los números
+
+- [01. Tokenización](https://aaramirez.github.io/modelos-de-ia/01-tokenizacion.md)
+- [02. Embeddings](https://aaramirez.github.io/modelos-de-ia/02-embeddings.md)
+
+## Parte 2 · La arquitectura
+
+- [03. Atención y Transformer](https://aaramirez.github.io/modelos-de-ia/03-atencion-y-transformer.md)
+
+## Parte 3 · Cómo se entrena
+
+- [04. Preentrenamiento](https://aaramirez.github.io/modelos-de-ia/04-preentrenamiento.md)
+- [05. Ajuste fino y alineamiento](https://aaramirez.github.io/modelos-de-ia/05-ajuste-y-alineamiento.md)
+
+## Parte 4 · Cómo genera y razona
+
+- [06. Generar](https://aaramirez.github.io/modelos-de-ia/06-generar.md)
+- [07. Multimodales y difusión](https://aaramirez.github.io/modelos-de-ia/07-multimodales-y-difusion.md)
+- [08. Razonamiento](https://aaramirez.github.io/modelos-de-ia/08-razonamiento.md)
+
+## Parte 5 · Evaluar y elegir
+
+- [09. Evaluar modelos](https://aaramirez.github.io/modelos-de-ia/09-evaluar-modelos.md)
+- [10. Abiertos, cerrados y costo](https://aaramirez.github.io/modelos-de-ia/10-abiertos-cerrados-y-costo.md)
